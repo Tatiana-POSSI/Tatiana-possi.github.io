@@ -1,6 +1,6 @@
 ---
 title: Tatiana POSSI
-subtitle: PhD Student in Finance · University of Luxembourg
+subtitle: PhD Student
 description: Rayda Tatiana Possi Tahabo (Tatiana POSSI) is a PhD Student in Finance at the University of Luxembourg, working on time series econometrics and structural change.
 body-classes: home-page
 html-math-method: plain
@@ -28,7 +28,7 @@ I am a PhD student in Finance at the University of Luxembourg. My research focus
 
 ## Main research fields
 
-Time Series Econometrics, Mathematical Statistics, Financial Econometrics, and Asymptotic Theory.
+Time Series Analysis, Econometrics, and Macrofinance.
 
 ::::
 

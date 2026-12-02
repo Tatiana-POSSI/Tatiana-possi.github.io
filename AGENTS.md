@@ -6,7 +6,7 @@ Keep Quarto Markdown as the source of truth for public content. Apply changes wi
 
 - Check wording, names, institution, dates and status against the most recent material Rayda supplied. Record discrepancies for review. Keep factual statements concise.
 - Use `research-type` in each research record. Add working papers, publications, talks, links and resources only with verified details. Show genuine fields only.
-- Reuse `_academic.yml`, the research interests partial and the Quarto templates when applicable. Keep research entries, CV and profile metadata consistent.
+- Reuse `_academic.yml` and the Quarto templates when applicable. Keep research entries, CV and profile metadata consistent.
 - Keep vacant publication sections out of the public pages. Prefer useful descriptions of active areas over invented filler.
 
 ## Private material and publishing

@@ -21,7 +21,7 @@ For a private review, render with `quarto render --profile review --output-dir _
 | Name, appointment, affiliation or programme wording | `_academic.yml` and the corresponding page metadata and homepage Person record |
 | Homepage introduction, research fields, education or honours | `index.qmd` |
 | Professional contact links | `index.qmd`, `_quarto.yml` and the homepage Person record |
-| Research page interests | `_includes/research-interests.qmd` |
+| Manuscript in preparation and its collaborators | `research/index.qmd` |
 | Thesis, paper or publication | `research/projects/` and `references.bib` |
 | Course or activity record | `teaching/courses/` or `activities/entries/` |
 | Approved public media | `assets/images/` or `assets/documents/approved/` |

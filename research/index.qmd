@@ -1,31 +1,16 @@
 ---
 title: Research
 subtitle: Time series econometrics, mathematical statistics and applications to finance.
-description: Current doctoral research in time series econometrics and master's theses by Rayda Tatiana Possi Tahabo on ARMAX residuals, portfolio optimization and financial risk.
+description: On Structural Change Detection in the Presence of Trends and Seasonality, a manuscript in preparation by Rayda Tatiana Possi Tahabo, and her previous master's theses.
 body-classes: section-page
 html-math-method: plain
+section-divs: false # Include the manuscript heading in site search.
 listing:
   id: research-archive
   contents: projects/**/*.qmd
   template: ../_includes/research-list.ejs.md
   sort: "year desc"
 ---
-
-::::::: {.editorial-section .research-focus}
-
-:::::: {.section-label}
-
-## Current doctoral research
-
-::::::
-
-:::::: {.section-content}
-
-{{< include ../_includes/research-introduction.qmd >}}
-
-::::::
-
-:::::::
 
 ::::::: {.editorial-section}
 
@@ -37,31 +22,17 @@ listing:
 
 :::::: {.section-content}
 
-::::: {.research-record .quarto-include-in-search-index}
+::::: {.research-record}
 
 [Manuscript in preparation · University of Luxembourg · 2026–present]{.record-meta}
 
-### On Structural Change Detection in the Presence of Trends {#structural-change-detection-in-the-presence-of-trends}
+### On Structural Change Detection in the Presence of Trends and Seasonality {#structural-change-detection-in-the-presence-of-trends-and-seasonality}
 
 The project investigates the asymptotic behaviour of residual partial-sum processes in VARMA models with polynomial time trends and unit roots. It aims to develop statistical methods for detecting structural breaks and identifying the affected components of multivariate time series. The work combines theoretical analysis with empirical applications to inflation dynamics and disaggregated price indices.
 
+This research is conducted in collaboration with [Benjamin Holcblat](https://www.uni.lu/fdef-en/people/benjamin-holcblat/) at the University of Luxembourg and [Steffen Grønneberg](https://www.bi.no/en/about-bi/employees/department-of-data-science-and-analytics/steffen-gronneberg/) at BI Norwegian Business School.
+
 :::::
-
-::::::
-
-:::::::
-
-::::::: {.editorial-section}
-
-:::::: {.section-label}
-
-## Research interests
-
-::::::
-
-:::::: {.section-content}
-
-{{< include ../_includes/research-interests.qmd >}}
 
 ::::::
 
